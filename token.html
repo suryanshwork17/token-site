@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Generating Access</title>
+  <script>
+    function generateToken() {
+      let chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+      let token = "";
+      for (let i = 0; i < 6; i++) {
+        token += chars.charAt(Math.floor(Math.random() * chars.length));
+      }
+      window.location.href = "https://t.me/newvideosphotobot?start=" + token;
+    }
+    window.onload = generateToken;
+  </script>
+</head>
+<body>
+  <p>Generating access… please wait</p>
+</body>
+</html>
